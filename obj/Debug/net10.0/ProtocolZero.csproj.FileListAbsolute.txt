@@ -1,0 +1,15 @@
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\bin\Debug\net10.0\ProtocolZero.exe
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\bin\Debug\net10.0\ProtocolZero.deps.json
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\bin\Debug\net10.0\ProtocolZero.runtimeconfig.json
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\bin\Debug\net10.0\ProtocolZero.dll
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\bin\Debug\net10.0\ProtocolZero.pdb
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.AssemblyInfoInputs.cache
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.AssemblyInfo.cs
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.csproj.CoreCompileInputs.cache
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.sourcelink.json
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.dll
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\refint\ProtocolZero.dll
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.pdb
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ProtocolZero.genruntimeconfig.cache
+C:\Users\TUF\OneDrive\Belgeler\GitHub\ProtocolZero\obj\Debug\net10.0\ref\ProtocolZero.dll
