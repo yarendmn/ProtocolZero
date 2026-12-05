@@ -33,4 +33,25 @@ public class Laboratuvar : Oda
             Console.WriteLine(sensor);
         }
     }
+
+        public string GuvenlikKoduHesapla()
+    {
+        int enBuyuk = sensorler[0];
+        int yirmidenBuyukSayisi = 0;
+
+        for (int i = 0; i < sensorler.Length; i++)
+        {
+            if (sensorler[i] > enBuyuk)
+            {
+                enBuyuk = sensorler[i];
+            }
+
+            if (sensorler[i] > 20)
+            {
+                yirmidenBuyukSayisi++;
+            }
+        }
+
+        return enBuyuk.ToString() + yirmidenBuyukSayisi.ToString();
+    }
 }

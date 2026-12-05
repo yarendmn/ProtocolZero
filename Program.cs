@@ -1,56 +1,28 @@
 ﻿Oyuncu oyuncu = new Oyuncu("Yaren", 100, "Giris");
 
-Console.WriteLine($"Oyuncu Adı: {oyuncu.Ad}");
-Console.WriteLine($"Kalan Enerji: {oyuncu.Enerji}");
-Console.WriteLine($"Bulunduğu Oda: {oyuncu.BulunduguOda}");
 
-oyuncu.EsyaTopla("Anahtar");
+// Oyuncuya sigorta veriyoruz.
 oyuncu.EsyaTopla("Sigorta");
 
-oyuncu.EnvanteriGoster();
-
-
-oyuncu.OdaDegistir("Depo");
-
-Console.WriteLine("");
-
-KontrolOdasi kontrol = new KontrolOdasi();
-Depo depo = new Depo();
+// Nesneleri oluşturuyoruz.
+Jenerator jenerator = new Jenerator();
 Laboratuvar laboratuvar = new Laboratuvar();
-GuvenlikCikisi cikis = new GuvenlikCikisi();
 
-kontrol.OdayiIncele();
-depo.OdayiIncele();
-laboratuvar.OdayiIncele();
-cikis.OdayiIncele();
+string kod = laboratuvar.GuvenlikKoduHesapla();
 
-Console.WriteLine("");
+Console.WriteLine("Hesaplanan guvenlik kodu: " + kod);
 
+GuvenlikPaneli panel = new GuvenlikPaneli(kod);
 
-Laboratuvar laboratuvar1 = new Laboratuvar();
-
-// Önce kapıyı kontrol et
-laboratuvar.OdayaGir();
-
-// Erişim kartı al
-oyuncu.EsyaTopla("Erisim Karti");
-
-// Kapıyı aç
-laboratuvar.KapiyiAc(oyuncu);
-
-// Tekrar girmeyi dene
-laboratuvar.OdayaGir();
-
-
-Oda[] odalar =
+// Interface üzerinden iki nesneyi de tutuyoruz.
+IEtkilesilebilir[] nesneler =
 {
-    new KontrolOdasi(),
-    new Depo(),
-    new Laboratuvar(),
-    new GuvenlikCikisi()
+    jenerator,
+    panel
 };
 
-foreach (Oda oda in odalar)
+// Her nesneyle etkileşime geçiyoruz.
+foreach (IEtkilesilebilir nesne in nesneler)
 {
-    oda.OdayiIncele();
+    nesne.Etkiles(oyuncu);
 }
