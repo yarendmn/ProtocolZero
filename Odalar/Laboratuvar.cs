@@ -12,10 +12,10 @@ public class Laboratuvar : Oda
 
         public bool KapiyiAc(Oyuncu oyuncu)
         {
-            if (ErisimeAcik)
-            {
+        if (ErisimeAcik)
+        {
             return true;
-            }
+        }
 
         if (oyuncu.EnvanterdeVarMi("Erisim Karti"))
         {
