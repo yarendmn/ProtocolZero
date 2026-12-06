@@ -11,7 +11,13 @@ public class Jenerator : IEtkilesilebilir
 
     public void Etkiles(Oyuncu oyuncu)
     {
-        if (oyuncu.Envanter.Contains("Sigorta"))
+        if (Calisiyor)
+        {
+            Console.WriteLine("Jenerator zaten calisiyor.");
+            return;
+        }
+
+        if (oyuncu.EnvanterdeVarMi("Sigorta"))
         {
             Calisiyor = true;
             Console.WriteLine("Jenerator calistirildi!");

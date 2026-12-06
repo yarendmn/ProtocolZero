@@ -12,6 +12,6 @@ public class GuvenlikCikisi : Oda
     {
         Console.WriteLine("Guvenlik cikisindasin.");
         Console.WriteLine("Ana kapi kilitli.");
-        Console.WriteLine("Guvenlik kodu ve elektrik sistemi gerekiyor.");
+        Console.WriteLine("Kapinin acilmasi icin jenerator calismali ve dogru kod girilmeli.");
     }
 }

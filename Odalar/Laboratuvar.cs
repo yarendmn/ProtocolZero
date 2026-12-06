@@ -10,16 +10,23 @@ public class Laboratuvar : Oda
         ErisimeAcik = false;
     }
 
-        public void KapiyiAc(Oyuncu oyuncu)
-    {
-        if (oyuncu.Envanter.Contains("Erisim Karti"))
+        public bool KapiyiAc(Oyuncu oyuncu)
+        {
+            if (ErisimeAcik)
+            {
+            return true;
+            }
+
+        if (oyuncu.EnvanterdeVarMi("Erisim Karti"))
         {
             ErisimeAcik = true;
             Console.WriteLine("Laboratuvar kapisi acildi!");
+            return true;
         }
         else
         {
             Console.WriteLine("Erisim kartin yok! Kapi acilamiyor.");
+            return true;
         }
     }
 
