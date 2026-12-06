@@ -1,0 +1,22 @@
+
+# Build klasorleri
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Kullaniciya ozel dosyalar
+*.log
+
+# Isletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
